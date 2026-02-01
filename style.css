@@ -1,0 +1,312 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins' , sans-serif ;
+    box-sizing: border-box;
+}
+body{
+    background: black;
+    color: white;
+}
+#Header{
+    width: 100%;
+    height: 100vh;
+    background-image: url(images/IMG-20250706-WA0137.jpg);
+    background-size: cover;
+    background-position: center ;
+}
+.container{
+    padding: 10px 10%;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.Logo{
+    width: 140px;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 20px;
+}
+nav ul li a{
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    position: relative;
+}
+nav ul li a::after{
+    content: '';
+    width: 0px;
+    height: 3px;
+    background: black;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s;
+}
+nav ul li a:hover::after{
+    width: 100%;
+}
+.Header-Text{
+    margin-top: 30%;
+    font-size: 30px;
+}
+.Header-Text p{
+    color: #262626;
+}
+.Header-Text h1{
+    font-size: 50px;
+    margin-top: 50px;
+}
+.Header-Text h1 span{
+    color: #262626;
+}
+/*-----------------ABOUT--------------*/
+#About{
+    padding: 100px 0;
+    color: #ababab;
+}
+.Row{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.About-Col-1{
+    flex-basis: 40%;
+}
+.About-Col-1 img{
+    width: 100%;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+}
+.About-Col-2{
+    flex-basis: 55%;
+}
+.Sub-Title{
+    font-size: 60px;
+    font-weight: 600;
+}
+.Tab-Titles{
+    display: flex;
+    margin: 20px 40px;
+}
+.Tab-Links{
+    margin-right: 50px;
+    font-size: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+}
+.Tab-Links::after{
+    content: '';
+    width: 0px;
+    height: 3px;
+    background: white;
+    position: absolute;
+    left: 0px;
+    bottom: -8px;
+    transition: 0.5s;
+}
+.Tab-Links.Active-Links::after{
+    width: 50%;
+}
+.Tab-Contents ul li{
+    list-style: none;
+    margin: 10px 0;
+}
+.Tab-Contents ul li span{
+    color: #b54769;
+    font-size: 14px;
+}
+.Tab-Contents{
+    display: none;
+}
+.Tab-Contents.Active-Tab{
+    display: block;
+}
+/*---------------------SERVICE---------------------*/
+#Services{
+    padding: 30px 0;
+}
+.Services-List{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    grid-gap:40px;
+    margin-top: 50px;
+}
+.Services-List div{
+    background: #262626;
+    padding: 40px;
+    font-size: 13px;
+    font-weight: 300;
+    border-radius: 10px;
+    transition: background 0.5s , transform 0.5s ;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.Services-List div i{
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+.Services-List div h2{
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+.Services-List div a{
+    font-size: 12px;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #fff;
+    display: inline-block;
+}
+.Services-List div:hover{
+    background: skyblue;
+    transform: translateY(-10px);
+}
+/*---------------------PORTFOLIO---------------------*/
+#Portfolio{
+    padding: 50px 0;
+}
+.Work-List{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    grid-gap:40px;
+    margin-top: 50px;
+}
+.Work{
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+.Work img{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    transition: transform 0.5s;
+}
+.Layer{
+    width: 100%;
+    height: 0;
+    background: linear-gradient(rgba(0,0,0,0.5) ,#ff004f);
+    border-radius: 10px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 40px;
+    text-align: center;
+    font-size: 14px;
+    transition: height 0.5s;
+}
+.Layer h3{
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.Layer a{
+    margin-top: 20px;
+    text-decoration: none;
+    font-size: 18px;
+    line-height: 60px;
+    border-radius: 15px;
+}
+.Work:hover img{
+    transform: scale(1.1);
+}
+.Work:hover .Layer{
+    height: 100%;
+}
+.Button{
+    display: block;
+    margin: 50px auto;
+    width: fit-content;
+    border: 1px solid #ff004f;
+    padding: 14px 50px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: whitesmoke;
+    transition: background 0.5s;
+}
+.Button:hover{
+    background: #ff004f;
+}
+/*---------------------CONTACT---------------------*/
+.Contact-Left{
+    flex-basis: 35%;
+}
+.Contact-Right{
+    flex-basis: 60%;
+}
+.Contact-Left p{
+    margin-top: 30px;
+}
+.Contact-Left p i{
+    color: #ff004f;
+    margin: 15px;
+    font-size: 25px;
+}
+.Social-Icons{
+    margin-top: 30px;
+}
+.Social-Icons a{
+    text-decoration: none;
+    display: inline-block;
+    color: #ababab;
+    margin-right: 15px;
+    transition: transform 0.5s;
+    -webkit-transition: transform 0.5s;
+    -moz-transition: transform 0.5s;
+    -ms-transition: transform 0.5s;
+    -o-transition: transform 0.5s;
+}
+.Social-Icons a:hover{
+    color: #ff004f;
+    transform: translateY(-5px);
+}
+.Download{
+    margin-top: 20px;
+    display: inline-block;
+    background: #ff004f;
+}
+.Contact-Right form{
+    width: 100%;
+}
+form input, form textarea{
+    width: 100%;
+    border: 0;
+    outline: none;
+    background: #262626;
+    padding: 15px;
+    margin: 15px 0;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 6px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+}
+form .Download{
+    padding: 14px 60px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.CopyRight{
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    background: #262626;
+    font-weight: 300;
+    margin-top: 20px;
+}
